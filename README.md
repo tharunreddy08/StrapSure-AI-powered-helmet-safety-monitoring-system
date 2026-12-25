@@ -6,8 +6,6 @@
 
 **Live Demo:** [https://road-safety-hackathon-cxkj.onrender.com/](https://road-safety-hackathon-cxkj.onrender.com/)
 
-> **Status as of 25 December 2026:** This is a browser prototype. No field test has been conducted. Dashboard figures are generated sample data, and the four sites shown in the app are examples, not actual installations. Live camera analysis is switched off on the hosted link.
-
 ## 1. Theme and Problem Statement
 
 **Theme 2: Protecting Two-Wheeler Riders and Pedestrians**
