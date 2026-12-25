@@ -1,0 +1,6 @@
+{
+  "name": "StrapSure – Smart Helmet Safety",
+  "description": "AI-powered helmet type, chin strap fastening, and multi-rider compliance monitoring system with live digital LED roadside signage and anonymised analytics.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
